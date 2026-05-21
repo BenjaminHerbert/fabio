@@ -1,31 +1,70 @@
+# contrib.go.opencensus.io/exporter/ocagent v0.3.0
+## explicit
+# github.com/Azure/azure-sdk-for-go v22.2.2+incompatible
+## explicit
+# github.com/Azure/go-autorest v11.2.7+incompatible
+## explicit
+# github.com/DataDog/datadog-go v0.0.0-20180822151419-281ae9f2d895
+## explicit
 # github.com/Shopify/sarama v1.19.0
+## explicit
 github.com/Shopify/sarama
+# github.com/Shopify/toxiproxy v2.1.3+incompatible
+## explicit
 # github.com/apache/thrift v0.0.0-20181028152738-da1169d75b15
+## explicit
 github.com/apache/thrift/lib/go/thrift
+# github.com/armon/go-metrics v0.0.0-20180917152333-f0300d1749da
+## explicit
 # github.com/armon/go-proxyproto v0.0.0-20180202201750-5b7edb60ff5f
+## explicit
 github.com/armon/go-proxyproto
+# github.com/armon/go-radix v1.0.0
+## explicit
+# github.com/aws/aws-sdk-go v1.15.76
+## explicit
+# github.com/beorn7/perks v0.0.0-20180321164747-3a771d992973
+## explicit
 # github.com/circonus-labs/circonus-gometrics v2.2.4+incompatible
+## explicit
 github.com/circonus-labs/circonus-gometrics
 github.com/circonus-labs/circonus-gometrics/api
 github.com/circonus-labs/circonus-gometrics/api/config
 github.com/circonus-labs/circonus-gometrics/checkmgr
 # github.com/circonus-labs/circonusllhist v0.0.0-20160526043813-d724266ae527
+## explicit
 github.com/circonus-labs/circonusllhist
+# github.com/coreos/etcd v3.3.10+incompatible
+## explicit
+# github.com/coreos/go-semver v0.2.0
+## explicit
 # github.com/cyberdelia/go-metrics-graphite v0.0.0-20150826032200-b8345b7f01d5
+## explicit
 github.com/cyberdelia/go-metrics-graphite
 # github.com/davecgh/go-spew v1.1.1
+## explicit
 github.com/davecgh/go-spew/spew
+# github.com/dgrijalva/jwt-go v3.2.0+incompatible
+## explicit
 # github.com/eapache/go-resiliency v1.1.0
+## explicit
 github.com/eapache/go-resiliency/breaker
 # github.com/eapache/go-xerial-snappy v0.0.0-20180814174437-776d5712da21
+## explicit
 github.com/eapache/go-xerial-snappy
 # github.com/eapache/queue v1.1.0
+## explicit
 github.com/eapache/queue
 # github.com/fatih/structs v0.0.0-20160601093117-5ada2f449b10
+## explicit
 github.com/fatih/structs
 # github.com/go-logfmt/logfmt v0.3.0
+## explicit
 github.com/go-logfmt/logfmt
+# github.com/go-sql-driver/mysql v1.4.1
+## explicit
 # github.com/gobwas/glob v0.0.0-20180208211842-19c076cdf202
+## explicit
 github.com/gobwas/glob
 github.com/gobwas/glob/compiler
 github.com/gobwas/glob/match
@@ -35,31 +74,50 @@ github.com/gobwas/glob/syntax/lexer
 github.com/gobwas/glob/util/runes
 github.com/gobwas/glob/util/strings
 # github.com/gogo/protobuf v1.2.1
+## explicit
 github.com/gogo/protobuf/proto
 # github.com/golang/protobuf v1.2.0
+## explicit
 github.com/golang/protobuf/proto
 github.com/golang/protobuf/ptypes
 github.com/golang/protobuf/ptypes/any
 github.com/golang/protobuf/ptypes/duration
 github.com/golang/protobuf/ptypes/timestamp
 # github.com/golang/snappy v0.0.0-20180518054509-2e65f85255db
+## explicit
 github.com/golang/snappy
 # github.com/hashicorp/consul v1.4.2
+## explicit
 github.com/hashicorp/consul/api
 # github.com/hashicorp/errwrap v0.0.0-20141028054710-7554cd9344ce
+## explicit
 github.com/hashicorp/errwrap
 # github.com/hashicorp/go-cleanhttp v0.5.0
+## explicit
 github.com/hashicorp/go-cleanhttp
+# github.com/hashicorp/go-immutable-radix v1.0.0
+## explicit
+# github.com/hashicorp/go-msgpack v0.0.0-20150518234257-fa3f63826f7c
+## explicit
 # github.com/hashicorp/go-multierror v0.0.0-20150916205742-d30f09973e19
+## explicit
 github.com/hashicorp/go-multierror
 # github.com/hashicorp/go-retryablehttp v0.5.0
+## explicit
 github.com/hashicorp/go-retryablehttp
 # github.com/hashicorp/go-rootcerts v0.0.0-20160503143440-6bb64b370b90
+## explicit
 github.com/hashicorp/go-rootcerts
 # github.com/hashicorp/go-sockaddr v0.0.0-20180320115054-6d291a969b86
+## explicit
 github.com/hashicorp/go-sockaddr
 github.com/hashicorp/go-sockaddr/template
+# github.com/hashicorp/go-uuid v1.0.0
+## explicit
+# github.com/hashicorp/golang-lru v0.5.0
+## explicit
 # github.com/hashicorp/hcl v0.0.0-20160607001940-d7400db7143f
+## explicit
 github.com/hashicorp/hcl
 github.com/hashicorp/hcl/hcl/ast
 github.com/hashicorp/hcl/hcl/parser
@@ -69,28 +127,58 @@ github.com/hashicorp/hcl/hcl/token
 github.com/hashicorp/hcl/json/parser
 github.com/hashicorp/hcl/json/scanner
 github.com/hashicorp/hcl/json/token
+# github.com/hashicorp/memberlist v0.1.0
+## explicit
 # github.com/hashicorp/serf v0.7.0
+## explicit
 github.com/hashicorp/serf/coordinate
 # github.com/hashicorp/vault v0.6.0
+## explicit
 github.com/hashicorp/vault/api
+# github.com/hashicorp/yamux v0.0.0-20181012175058-2f1d1f20f75d
+## explicit
 # github.com/kr/logfmt v0.0.0-20140226030751-b84e30acd515
+## explicit
 github.com/kr/logfmt
+# github.com/lib/pq v1.0.0
+## explicit
 # github.com/magiconair/properties v0.0.0-20171031211101-49d762b9817b
+## explicit
 github.com/magiconair/properties
+# github.com/marstr/guid v1.1.0
+## explicit
+# github.com/matttproud/golang_protobuf_extensions v1.0.1
+## explicit
+# github.com/miekg/dns v1.0.15
+## explicit
+# github.com/mitchellh/copystructure v1.0.0
+## explicit
 # github.com/mitchellh/go-homedir v0.0.0-20160606030122-1111e456ffea
+## explicit
 github.com/mitchellh/go-homedir
+# github.com/mitchellh/go-testing-interface v1.0.0
+## explicit
 # github.com/mitchellh/mapstructure v0.0.0-20160212031839-d2dd02622084
+## explicit
 github.com/mitchellh/mapstructure
+# github.com/mitchellh/reflectwalk v1.0.0
+## explicit
 # github.com/mwitkow/grpc-proxy v0.0.0-20181017164139-0f1106ef9c76
+## explicit
 github.com/mwitkow/grpc-proxy/proxy
+# github.com/ncw/swift v1.0.42
+## explicit
 # github.com/opentracing-contrib/go-observer v0.0.0-20170622124052-a52f23424492
+## explicit
 github.com/opentracing-contrib/go-observer
 # github.com/opentracing/opentracing-go v1.0.2
+## explicit
 github.com/opentracing/opentracing-go
 github.com/opentracing/opentracing-go/ext
 github.com/opentracing/opentracing-go/log
 github.com/opentracing/opentracing-go/mocktracer
 # github.com/openzipkin/zipkin-go-opentracing v0.3.4
+## explicit
 github.com/openzipkin/zipkin-go-opentracing
 github.com/openzipkin/zipkin-go-opentracing/flag
 github.com/openzipkin/zipkin-go-opentracing/thrift/gen-go/scribe
@@ -98,53 +186,96 @@ github.com/openzipkin/zipkin-go-opentracing/thrift/gen-go/zipkincore
 github.com/openzipkin/zipkin-go-opentracing/types
 github.com/openzipkin/zipkin-go-opentracing/wire
 # github.com/pascaldekloe/goe v0.0.0-20150719195608-f99183613f48
+## explicit
 github.com/pascaldekloe/goe/verify
 # github.com/pierrec/lz4 v2.0.5+incompatible
+## explicit
 github.com/pierrec/lz4
 github.com/pierrec/lz4/internal/xxh32
 # github.com/pkg/errors v0.8.0
+## explicit
 github.com/pkg/errors
 # github.com/pkg/profile v1.2.1
+## explicit
 github.com/pkg/profile
+# github.com/pmezard/go-difflib v1.0.0
+## explicit
+# github.com/prometheus/client_golang v0.9.1
+## explicit
+# github.com/prometheus/client_model v0.0.0-20180712105110-5c3871d89910
+## explicit
+# github.com/prometheus/common v0.0.0-20181113130724-41aa239b4cce
+## explicit
+# github.com/prometheus/procfs v0.0.0-20181005140218-185b4288413d
+## explicit
 # github.com/pubnub/go-metrics-statsd v0.0.0-20170124014003-7da61f429d6b
+## explicit
 github.com/pubnub/go-metrics-statsd
 # github.com/rakyll/statik v0.1.6
+## explicit
 github.com/rakyll/statik
 github.com/rakyll/statik/fs
 # github.com/rcrowley/go-metrics v0.0.0-20180503174638-e2704e165165
+## explicit
 github.com/rcrowley/go-metrics
 # github.com/rogpeppe/fastuuid v0.0.0-20150106093220-6724a57986af
+## explicit
 github.com/rogpeppe/fastuuid
+# github.com/samuel/go-zookeeper v0.0.0-20180130194729-c4fab1ac1bec
+## explicit
+# github.com/satori/go.uuid v1.2.0
+## explicit
+# github.com/sean-/seed v0.0.0-20170313163322-e2103e2c3529
+## explicit
 # github.com/sergi/go-diff v0.0.0-20170118131230-24e2351369ec
+## explicit
 github.com/sergi/go-diff/diffmatchpatch
+# github.com/stretchr/testify v1.2.2
+## explicit
 # github.com/tg123/go-htpasswd v0.0.0-20190305225429-d38e564730bf
+## explicit
 github.com/tg123/go-htpasswd
 # github.com/tv42/httpunix v0.0.0-20150427012821-b75d8614f926
+## explicit
 github.com/tv42/httpunix
-# golang.org/x/crypto v0.0.0-20181112202954-3d3f9f413869
+# github.com/ugorji/go/codec v0.0.0-20181022190402-e5e69e061d4f
+## explicit
+# go.opencensus.io v0.18.0
+## explicit
+# golang.org/x/crypto v0.45.0
+## explicit; go 1.24.0
 golang.org/x/crypto/bcrypt
 golang.org/x/crypto/blowfish
-# golang.org/x/net v0.0.0-20181114220301-adae6a3d119a
+# golang.org/x/net v0.47.0
+## explicit; go 1.24.0
 golang.org/x/net/context
 golang.org/x/net/http/httpguts
 golang.org/x/net/http2
 golang.org/x/net/http2/hpack
 golang.org/x/net/idna
+golang.org/x/net/internal/httpcommon
 golang.org/x/net/internal/timeseries
 golang.org/x/net/trace
 golang.org/x/net/websocket
-# golang.org/x/sync v0.0.0-20181108010431-42b317875d0f
+# golang.org/x/sync v0.18.0
+## explicit; go 1.24.0
 golang.org/x/sync/singleflight
-# golang.org/x/sys v0.0.0-20181122145206-62eef0e2fa9b
+# golang.org/x/sys v0.38.0
+## explicit; go 1.24.0
 golang.org/x/sys/unix
-# golang.org/x/text v0.3.0
+# golang.org/x/text v0.31.0
+## explicit; go 1.24.0
 golang.org/x/text/secure/bidirule
 golang.org/x/text/transform
 golang.org/x/text/unicode/bidi
 golang.org/x/text/unicode/norm
+# google.golang.org/appengine v1.3.0
+## explicit
 # google.golang.org/genproto v0.0.0-20190219182410-082222b4a5c5
+## explicit
 google.golang.org/genproto/googleapis/rpc/status
 # google.golang.org/grpc v1.16.0
+## explicit
 google.golang.org/grpc
 google.golang.org/grpc/balancer
 google.golang.org/grpc/balancer/base
